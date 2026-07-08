@@ -36,7 +36,6 @@ This hackpad uses KMK firmware for everything.
 
 - The 6 keys currently act as shortcuts . 
 
-![firmware img]()
 I might add more in the future! That's it for now
 
 ## BOM:
