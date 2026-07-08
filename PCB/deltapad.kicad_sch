@@ -2032,7 +2032,7 @@
 			(uuid "310f4c7a-cd89-4251-a067-6cd18f7ea30b")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "SW1")
 					(unit 1)
@@ -2112,7 +2112,7 @@
 			(uuid "b80307ad-fb50-4987-895f-e2568fb19e51")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "SW6")
 					(unit 1)
@@ -2216,7 +2216,7 @@
 			(uuid "41f4f0be-14c1-452c-b92a-608eb3f15102")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "D3")
 					(unit 1)
@@ -2320,7 +2320,7 @@
 			(uuid "5fa1cc60-b764-4809-8e24-bece99ce7b91")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "D6")
 					(unit 1)
@@ -2424,7 +2424,7 @@
 			(uuid "a193e880-e0d7-4a35-bd4f-edcc805bf408")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "D4")
 					(unit 1)
@@ -2466,7 +2466,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "footprints:SK6812MINI-E_fixed"
 			(at 113.03 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -2514,7 +2514,7 @@
 			(uuid "5eaeaa83-403b-4a70-9c0d-ccf5d322582e")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "D10")
 					(unit 1)
@@ -2618,7 +2618,7 @@
 			(uuid "b3967a5f-81f6-49dc-bac2-c622494bf638")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "D2")
 					(unit 1)
@@ -2698,7 +2698,7 @@
 			(uuid "73d7e23a-de3a-48e9-87a5-71e94c55f667")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "SW3")
 					(unit 1)
@@ -2778,7 +2778,7 @@
 			(uuid "47178e8e-3b9f-4d71-9a42-fff1b2cd1d2a")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "SW5")
 					(unit 1)
@@ -2882,7 +2882,7 @@
 			(uuid "8ac2961b-cc04-4e14-a815-d1a2508d3d40")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "D1")
 					(unit 1)
@@ -2986,7 +2986,7 @@
 			(uuid "95812a7c-93ef-4cf8-8367-d9536648eb7e")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "D5")
 					(unit 1)
@@ -3066,7 +3066,7 @@
 			(uuid "09cb86eb-f80a-45b6-a808-c72bf8cec1fa")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "SW4")
 					(unit 1)
@@ -3146,7 +3146,7 @@
 			(uuid "006a344a-ebf3-40c6-9a1d-08904f824cc5")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "SW2")
 					(unit 1)
@@ -3224,7 +3224,7 @@
 			(uuid "68843e7e-00c4-4518-93d7-e67238f1def5")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "#PWR011")
 					(unit 1)
@@ -3302,7 +3302,7 @@
 			(uuid "aa667a82-8608-44ec-bc6a-ec3bf1ed51d0")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "#PWR03")
 					(unit 1)
@@ -3418,7 +3418,7 @@
 			(uuid "e0d9e73a-bd2a-44cf-af1c-fa6774a51721")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "U1")
 					(unit 1)
@@ -3506,7 +3506,7 @@
 			(uuid "fd7c5cf5-f9fc-46e2-ba4a-41768f188d34")
 		)
 		(instances
-			(project "pcbnew"
+			(project "deltapad"
 				(path "/fa79309d-bdf1-4dd2-a3c2-024238f1a1d2"
 					(reference "U2")
 					(unit 1)
